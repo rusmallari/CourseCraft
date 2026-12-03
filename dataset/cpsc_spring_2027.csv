@@ -1,0 +1,180 @@
+course_id,course_name,class_number,section_number,component,session,days,start_time,end_time,meeting_pattern,room,modality,instructor,meeting_start_date,meeting_end_date,enrollment_status,term,meeting_time_arranged
+CPSC 120A,Introduction to Programming Lecture,18416,01,LEC,Regular,"MON,WED",08:30,09:20,MoWe 8:30AM - 9:20AM,E 202 - Lecture Room,In Person,Thomas Bettens,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 120A,Introduction to Programming Lecture,18417,02,LEC,Regular,"MON,WED",09:30,10:20,MoWe 9:30AM - 10:20AM,E 202 - Lecture Room,In Person,Thomas Bettens,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 120A,Introduction to Programming Lecture,18418,03,LEC,Regular,"MON,WED",10:30,11:20,MoWe 10:30AM - 11:20AM,E 202 - Lecture Room,In Person,Thomas Bettens,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 120L,Introduction to Programming Lab,18420,01,LAB,Regular,MON,11:30,13:20,Mo 11:30AM - 1:20PM,CS 408 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 120L,Introduction to Programming Lab,18421,02,LAB,Regular,WED,11:30,13:20,We 11:30AM - 1:20PM,CS 408 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 120L,Introduction to Programming Lab,18422,03,LAB,Regular,MON,11:30,13:20,Mo 11:30AM - 1:20PM,MOD 109 - Computer Lab (PC),In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 120L,Introduction to Programming Lab,18423,04,LAB,Regular,WED,11:30,13:20,We 11:30AM - 1:20PM,MOD 109 - Computer Lab (PC),In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 120L,Introduction to Programming Lab,18424,05,LAB,Regular,MON,13:30,15:20,Mo 1:30PM - 3:20PM,CS 408 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 120L,Introduction to Programming Lab,18425,06,LAB,Regular,WED,13:30,15:20,We 1:30PM - 3:20PM,CS 408 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 121A,Object Oriented Programming Lecture,18808,01,LEC,Regular,"TUE,THU",12:00,12:50,TuTh 12:00PM - 12:50PM,E 202 - Lecture Room,In Person,Garrett Whelan,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 121A,Object Oriented Programming Lecture,18807,05,LEC,Regular,"TUE,THU",11:00,11:50,TuTh 11:00AM - 11:50AM,E 202 - Lecture Room,In Person,Garrett Whelan,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 121A,Object Oriented Programming Lecture,18746,06,LEC,Regular,"TUE,THU",10:00,10:50,TuTh 10:00AM - 10:50AM,E 202 - Lecture Room,In Person,Paul Salvador Inventado,2027-01-23,2027-05-14,Closed,Spring 2027,False
+CPSC 121L,Object-Oriented Programming Lab,18432,01,LAB,Regular,MON,15:30,17:20,Mo 3:30PM - 5:20PM,MOD 109 - Computer Lab (PC),In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 121L,Object-Oriented Programming Lab,18433,02,LAB,Regular,WED,15:30,17:20,We 3:30PM - 5:20PM,MOD 109 - Computer Lab (PC),In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 121L,Object-Oriented Programming Lab,18441,11,LAB,Regular,TUE,14:00,15:50,Tu 2:00PM - 3:50PM,CS 300 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 121L,Object-Oriented Programming Lab,18442,12,LAB,Regular,THU,14:00,15:50,Th 2:00PM - 3:50PM,CS 300 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 121L,Object-Oriented Programming Lab,18443,13,LAB,Regular,TUE,14:00,15:50,Tu 2:00PM - 3:50PM,CS 101 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 121L,Object-Oriented Programming Lab,18444,14,LAB,Regular,THU,14:00,15:50,Th 2:00PM - 3:50PM,CS 101 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 121L,Object-Oriented Programming Lab,18445,15,LAB,Regular,TUE,16:00,17:50,Tu 4:00PM - 5:50PM,CS 300 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 121L,Object-Oriented Programming Lab,18446,16,LAB,Regular,THU,16:00,17:50,Th 4:00PM - 5:50PM,CS 300 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 131,Data Structures,18726,02,DIS,Regular,"MON,WED",16:00,17:15,MoWe 4:00PM - 5:15PM,E 202 - Lecture Room,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 131,Data Structures,18131,03,DIS,Regular,"MON,WED",17:30,18:45,MoWe 5:30PM - 6:45PM,E 202 - Lecture Room,In Person,Anli Ji,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 131,Data Structures,18159,04,DIS,Regular,"TUE,THU",11:30,12:45,TuTh 11:30AM - 12:45PM,E 321 - Lecture Room,In Person,Thomas Bettens,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 131,Data Structures,18156,05,DIS,Regular,"TUE,THU",08:30,09:45,TuTh 8:30AM - 9:45AM,CS 101 - Teaching Lab,In Person,Thomas Bettens,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 223N,Visual C# Programming,22428,05,DIS,Regular,MON,10:00,11:50,Mo 10:00AM - 11:50AM,CS 401 - Computer Lab,In Person,Floyd Holliday,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 223N,Visual C# Programming,22429,06,ACT,Regular,WED,10:00,11:50,We 10:00AM - 11:50AM,CS 401 - Computer Lab,In Person,Floyd Holliday,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 223P,Python Programming,18221,01,DIS,Regular,MON,08:00,09:50,Mo 8:00AM - 9:50AM,CS 408 - Teaching Lab,In Person,Siddhi Mane,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 223P,Python Programming,18222,02,LAB,Regular,WED,08:00,09:50,We 8:00AM - 9:50AM,CS 408 - Teaching Lab,In Person,Siddhi Mane,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 223P,Python Programming,18224,03,DIS,Regular,TUE,12:00,13:50,Tu 12:00PM - 1:50PM,CS 104 - Teaching Lab,In Person,Afshin Karimi,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 223P,Python Programming,18225,04,LAB,Regular,THU,12:00,13:50,Th 12:00PM - 1:50PM,CS 104 - Teaching Lab,In Person,Afshin Karimi,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 223P,Python Programming,18318,05,DIS,Regular,TUE,17:00,18:50,Tu 5:00PM - 6:50PM,CS 408 - Teaching Lab,In Person,Ankita Mohapatra,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 223P,Python Programming,18319,06,LAB,Regular,THU,17:00,18:50,Th 5:00PM - 6:50PM,CS 408 - Teaching Lab,In Person,Ankita Mohapatra,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 223P,Python Programming,18724,07,DIS,Regular,TUE,12:00,13:50,Tu 12:00PM - 1:50PM,CS 408 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 223P,Python Programming,18725,08,LAB,Regular,THU,12:00,13:50,Th 12:00PM - 1:50PM,CS 408 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 223P,Python Programming,18430,09,DIS,Regular,TUE,08:00,09:50,Tu 8:00AM - 9:50AM,CS 104 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 223P,Python Programming,18431,10,LAB,Regular,THU,08:00,09:50,Th 8:00AM - 9:50AM,CS 104 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 240,Computer Organization and Assembly Language,18454,01,DIS,Regular,TUE,13:00,14:50,Tu 1:00PM - 2:50PM,CS 401 - Computer Lab,In Person,Joshua Ku,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 240,Computer Organization and Assembly Language,18123,02,ACT,Regular,THU,13:00,14:50,Th 1:00PM - 2:50PM,CS 401 - Computer Lab,In Person,Joshua Ku,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 240,Computer Organization and Assembly Language,18213,05,DIS,Regular,TUE,15:00,16:50,Tu 3:00PM - 4:50PM,CS 104 - Teaching Lab,In Person,Joshua Ku,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 240,Computer Organization and Assembly Language,18214,06,ACT,Regular,THU,15:00,16:50,Th 3:00PM - 4:50PM,CS 104 - Teaching Lab,In Person,Joshua Ku,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 240,Computer Organization and Assembly Language,18227,07,DIS,Regular,TUE,17:00,18:50,Tu 5:00PM - 6:50PM,CS 104 - Teaching Lab,In Person,Joshua Ku,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 240,Computer Organization and Assembly Language,18228,08,ACT,Regular,THU,17:00,18:50,Th 5:00PM - 6:50PM,CS 104 - Teaching Lab,In Person,Joshua Ku,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 240,Computer Organization and Assembly Language,18122,11,DIS,Regular,TUE,10:00,11:50,Tu 10:00AM - 11:50AM,CS 408 - Teaching Lab,In Person,Floyd Holliday,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 240,Computer Organization and Assembly Language,18453,12,ACT,Regular,THU,10:00,11:50,Th 10:00AM - 11:50AM,CS 408 - Teaching Lab,In Person,Floyd Holliday,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 240,Computer Organization and Assembly Language,18351,15,DIS,Regular,MON,08:00,09:50,Mo 8:00AM - 9:50AM,CS 300 - Teaching Lab,In Person,Floyd Holliday,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 240,Computer Organization and Assembly Language,18352,16,ACT,Regular,WED,08:00,09:50,We 8:00AM - 9:50AM,CS 300 - Teaching Lab,In Person,Floyd Holliday,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 253,Cybersecurity Foundations and Principles,18271,04,DIS,Regular,"MON,WED",17:30,18:45,MoWe 5:30PM - 6:45PM,MH 406 - Lecture Room,In Person,A S M Rizvi,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 253,Cybersecurity Foundations and Principles,18306,05,DIS,Regular,MON,19:00,21:45,Mo 7:00PM - 9:45PM,E 202 - Lecture Room,In Person,Kenneth Kung,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 253,Cybersecurity Foundations and Principles,18455,07,DIS,Regular,WED,19:00,21:45,We 7:00PM - 9:45PM,E 202 - Lecture Room,In Person,Kenneth Kung,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 253,Cybersecurity Foundations and Principles,18710,09,DIS,Regular,"MON,WED",14:30,15:45,MoWe 2:30PM - 3:45PM,E 202 - Lecture Room,In Person,A S M Rizvi,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 253,Cybersecurity Foundations and Principles,18503,10,DIS,Regular,"TUE,THU",08:30,09:45,TuTh 8:30AM - 9:45AM,Hum 414 - Lecture Room,In Person,Yoonsuk Choi,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 253,Cybersecurity Foundations and Principles,18709,11,DIS,Regular,"TUE,THU",10:00,11:15,TuTh 10:00AM - 11:15AM,CS 102A - Lecture Room,In Person,Yoonsuk Choi,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 254,Applied Artificial Intelligence,18578,01,LEC,Regular,"MON,WED",16:00,17:15,MoWe 4:00PM - 5:15PM,CS 104 - Teaching Lab,In Person,Christopher Ryu,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 254,Applied Artificial Intelligence,18723,02,LEC,Regular,"MON,WED",13:00,14:15,MoWe 1:00PM - 2:15PM,CS 104 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 254,Applied Artificial Intelligence,18848,04,LEC,Regular,TUE,16:00,18:45,Tu 4:00PM - 6:45PM,MOD 107 - Computer Lab,In Person,Dhusdee Chandswang,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 315,Professional Ethics in Computing,18126,01,DIS,Regular,WED,19:00,21:45,We 7:00PM - 9:45PM,Hum 511 - Lecture Room,In Person,Beth Harnick-Shapiro,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 315,Professional Ethics in Computing,18729,02,DIS,Regular,THU,16:00,18:45,Th 4:00PM - 6:45PM,CS 101 - Teaching Lab,In Person,Floyd Holliday,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 315,Professional Ethics in Computing,18269,04,DIS,Regular,"TUE,THU",16:00,17:15,TuTh 4:00PM - 5:15PM,LH 315B - Lecture Room,In Person,Richard Slaughter,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 315,Professional Ethics in Computing,18690,08,DIS,Regular,"TUE,THU",17:30,18:45,TuTh 5:30PM - 6:45PM,LH 315B - Lecture Room,In Person,Richard Slaughter,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 315,Professional Ethics in Computing,18552,10,DIS,Regular,SAT,09:00,11:45,Sa 9:00AM - 11:45AM,Hum 409 - Lecture Room,In Person,Mustafa Ibrahim,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 315,Professional Ethics in Computing,22485,11,DIS,Regular,"MON,WED",17:30,18:45,MoWe 5:30PM - 6:45PM,GH 208 - Lecture Room,In Person,Nicole Traboulsi,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 315,Professional Ethics in Computing,22486,12,DIS,Regular,MON,19:00,21:45,Mo 7:00PM - 9:45PM,MH 412 - Lecture Room,In Person,Nicole Traboulsi,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 323,Compilers and Languages,18154,02,DIS,Regular,"TUE,THU",10:00,11:15,TuTh 10:00AM - 11:15AM,LH 403A - Lecture Room,In Person,Jiya Prashant Desai,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 323,Compilers and Languages,18162,03,DIS,Regular,"MON,WED",17:30,18:45,MoWe 5:30PM - 6:45PM,CS 408 - Teaching Lab,In Person,Rong Jin,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 323,Compilers and Languages,18242,04,DIS,Regular,"MON,WED",08:30,09:45,MoWe 8:30AM - 9:45AM,Hum 326B - Lecture Room,In Person,Jason Palomino,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 323,Compilers and Languages,18303,06,DIS,Regular,WED,19:00,21:45,We 7:00PM - 9:45PM,CS 102A - Lecture Room,In Person,Syed Hassan Shah,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 323,Compilers and Languages,18330,07,DIS,Regular,"TUE,THU",14:30,15:45,TuTh 2:30PM - 3:45PM,E 202 - Lecture Room,In Person,James Choi,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 323,Compilers and Languages,18339,08,DIS,Regular,"TUE,THU",13:00,14:15,TuTh 1:00PM - 2:15PM,E 202 - Lecture Room,In Person,James Choi,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 323,Compilers and Languages,18797,10,DIS,Regular,"MON,WED",14:30,15:45,MoWe 2:30PM - 3:45PM,CS 406 - Teaching Lab,In Person,Rong Jin,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 323,Compilers and Languages,18681,12,DIS,Regular,MON,19:00,21:45,Mo 7:00PM - 9:45PM,CS 102A - Lecture Room,In Person,Swayam Pati,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 323,Compilers and Languages,18682,13,DIS,Regular,SAT,09:00,11:45,Sa 9:00AM - 11:45AM,EC 008 - Lecture Room,In Person,Syed Hassan Shah,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 332,File Structures and Database Systems,18157,01,DIS,Regular,"MON,WED",16:00,17:15,MoWe 4:00PM - 5:15PM,TBA,In Person,Anli Ji,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 332,File Structures and Database Systems,18243,02,DIS,Regular,"TUE,THU",13:00,14:15,TuTh 1:00PM - 2:15PM,CS 110A - Lecture Room,In Person,Noha Abdou,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 332,File Structures and Database Systems,18226,03,DIS,Regular,"MON,WED",11:30,12:45,MoWe 11:30AM - 12:45PM,LH 315B - Lecture Room,In Person,Shawn Wang,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 332,File Structures and Database Systems,18660,04,DIS,Regular,SAT,09:00,11:45,Sa 9:00AM - 11:45AM,E 321 - Lecture Room,In Person,Nader Rashad,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 332,File Structures and Database Systems,18255,05,DIS,Regular,"MON,WED",10:00,11:15,MoWe 10:00AM - 11:15AM,Hum 226 - Lecture Room,In Person,Shawn Wang,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 332,File Structures and Database Systems,18456,07,DIS,Regular,FRI,08:00,10:45,Fr 8:00AM - 10:45AM,CS 104 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 332,File Structures and Database Systems,18514,08,DIS,Regular,"TUE,THU",14:30,15:45,TuTh 2:30PM - 3:45PM,CS 102A - Lecture Room,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 332,File Structures and Database Systems,18517,09,DIS,Regular,"TUE,THU",11:30,12:45,TuTh 11:30AM - 12:45PM,CS 102A - Lecture Room,In Person,Nader Rashad,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 332,File Structures and Database Systems,21384,11,DIS,Regular,"MON,WED",10:00,11:15,MoWe 10:00AM - 11:15AM,CS 102A - Lecture Room,In Person,Anli Ji,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 335,Algorithm Engineering,18057,01,DIS,Regular,"MON,WED",13:00,14:15,MoWe 1:00PM - 2:15PM,CS 406 - Teaching Lab,In Person,Sampson Akwafuo,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 335,Algorithm Engineering,18824,02,DIS,Regular,"MON,WED",11:30,12:45,MoWe 11:30AM - 12:45PM,CS 406 - Teaching Lab,In Person,Kevin Wortman,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 335,Algorithm Engineering,18823,03,DIS,Regular,"MON,WED",10:00,11:15,MoWe 10:00AM - 11:15AM,CS 408 - Teaching Lab,In Person,Kevin Wortman,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 335,Algorithm Engineering,18238,04,DIS,Regular,"MON,WED",16:00,17:15,MoWe 4:00PM - 5:15PM,EC 067 - Lecture Room,In Person,Kevin Wortman,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 335,Algorithm Engineering,18256,05,DIS,Regular,TUE,19:00,21:45,Tu 7:00PM - 9:45PM,GH 305 - Lecture Room,In Person,Mike Peralta,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 335,Algorithm Engineering,18345,07,DIS,Regular,"MON,WED",08:30,09:45,MoWe 8:30AM - 9:45AM,EC 203 - Lecture Room,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 335,Algorithm Engineering,18551,08,DIS,Regular,"TUE,THU",16:00,17:15,TuTh 4:00PM - 5:15PM,CS 110B - Lecture Room,In Person,Nathan Justin,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 335,Algorithm Engineering,18529,09,DIS,Regular,"TUE,THU",17:30,18:45,TuTh 5:30PM - 6:45PM,LH 403A - Lecture Room,In Person,Mike Peralta,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 349,Web Front-End Engineering,18561,05,DIS,Regular,SAT,09:00,11:45,Sa 9:00AM - 11:45AM,E 202 - Lecture Room,In Person,Tseng-Ching Shen,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 349,Web Front-End Engineering,18688,06,DIS,Regular,SAT,13:00,15:45,Sa 1:00PM - 3:45PM,CS 101 - Teaching Lab,In Person,Duy Ho,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 351,Operating Systems Concepts,18687,02,DIS,Regular,"MON,WED",16:00,17:15,MoWe 4:00PM - 5:15PM,CPAC 116 - Lecture Room,In Person,Doaa Abouzeid,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 351,Operating Systems Concepts,18161,03,DIS,Regular,SAT,09:00,11:45,Sa 9:00AM - 11:45AM,Hum 514 - Lecture Room,In Person,Abdul Motin Howlader,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 351,Operating Systems Concepts,18229,04,DIS,Regular,TUE,19:00,21:45,Tu 7:00PM - 9:45PM,LH 403A - Lecture Room,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 351,Operating Systems Concepts,18661,05,DIS,Regular,SAT,13:00,15:45,Sa 1:00PM - 3:45PM,Hum 522 - Lecture Room,In Person,Abdul Motin Howlader,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 351,Operating Systems Concepts,18262,06,DIS,Regular,"MON,WED",08:30,09:45,MoWe 8:30AM - 9:45AM,LH 403A - Lecture Room,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 351,Operating Systems Concepts,18457,07,DIS,Regular,"TUE,THU",13:00,14:15,TuTh 1:00PM - 2:15PM,LH 403A - Lecture Room,In Person,Mike Peralta,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 351,Operating Systems Concepts,18497,08,DIS,Regular,"TUE,THU",16:00,17:15,TuTh 4:00PM - 5:15PM,LH 403A - Lecture Room,In Person,Mike Peralta,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 351,Operating Systems Concepts,18534,09,DIS,Regular,MON,19:00,21:45,Mo 7:00PM - 9:45PM,Hum 511 - Lecture Room,In Person,Natasha Anderson,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 352,Cryptography,18183,01,DIS,Regular,MON,19:00,21:45,Mo 7:00PM - 9:45PM,CS 104 - Teaching Lab,In Person,Mikhail Gofman,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 352,Cryptography,18677,02,DIS,Regular,WED,19:00,21:45,We 7:00PM - 9:45PM,CS 104 - Teaching Lab,In Person,Kenytt Avery,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 362,Foundations of Software Engineering,18707,02,LEC,Regular,"MON,WED",16:00,17:15,MoWe 4:00PM - 5:15PM,LH 320 - Lecture Room,In Person,Paul Oginni,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 362,Foundations of Software Engineering,18646,03,LEC,Regular,SAT,13:00,15:45,Sa 1:00PM - 3:45PM,EC 008 - Lecture Room,In Person,Syed Hassan Shah,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 362,Foundations of Software Engineering,18647,04,LEC,Regular,SAT,09:00,11:45,Sa 9:00AM - 11:45AM,KHS 172 - Lecture Room,In Person,Gina Ackerman,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 362,Foundations of Software Engineering,18653,11,LEC,Regular,"TUE,THU",17:30,18:45,TuTh 5:30PM - 6:45PM,MH 513 - Lecture Room,In Person,Mustafa Ibrahim,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 362,Foundations of Software Engineering,21888,13,LEC,Regular,"TUE,THU",08:30,09:45,TuTh 8:30AM - 9:45AM,EC 063 - Lecture Room,In Person,Doaa Abouzeid,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 375,Introduction to Data Science and Big Data,18267,01,LEC,Regular,"TUE,THU",16:00,17:15,TuTh 4:00PM - 5:15PM,CS 401 - Computer Lab,In Person,Kenytt Avery,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 375,Introduction to Data Science and Big Data,18483,02,LEC,Regular,"TUE,THU",17:30,18:45,TuTh 5:30PM - 6:45PM,CS 401 - Computer Lab,In Person,Kenytt Avery,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 386,Introduction to Game Design and Production,18230,01,DIS,Regular,"MON,WED",14:30,15:45,MoWe 2:30PM - 3:45PM,EC 063 - Lecture Room,In Person,Michael Shafae,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 386,Introduction to Game Design and Production,18308,02,DIS,Regular,"MON,WED",13:00,14:15,MoWe 1:00PM - 2:15PM,E 202 - Lecture Room,In Person,Michael Shafae,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 386,Introduction to Game Design and Production,18331,03,DIS,Regular,"MON,WED",11:30,12:45,MoWe 11:30AM - 12:45PM,E 202 - Lecture Room,In Person,Michael Shafae,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 411,Mobile Device Application Programming,18686,04,DIS,Regular,THU,19:00,21:45,Th 7:00PM - 9:45PM,CS 101 - Teaching Lab,In Person,Tseng-Ching Shen,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 411,Mobile Device Application Programming,22195,06,DIS,Regular,TUE,19:00,21:45,Tu 7:00PM - 9:45PM,CS 101 - Teaching Lab,In Person,To Be Announced,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 431,Database and Applications,18181,01,DIS,Regular,"MON,WED",17:30,18:45,MoWe 5:30PM - 6:45PM,Hum 426 - Lecture Room,In Person,Steven Cooper,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 439,Theory of Computation,18343,02,DIS,Regular,"MON,WED",14:30,15:45,MoWe 2:30PM - 3:45PM,CS 104 - Teaching Lab,In Person,Kevin Wortman,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 440,Computer System Architecture,22646,05,DIS,Regular,"TUE,THU",19:00,20:15,TuTh 7:00PM - 8:15PM,EC 023 - Lecture Room,In Person,Qichao Dong,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 449,Web Back-End Engineering,18327,01,DIS,Regular,MON,19:00,21:45,Mo 7:00PM - 9:45PM,Hum 524 - Lecture Room,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 449,Web Back-End Engineering,18522,03,DIS,Regular,WED,19:00,21:45,We 7:00PM - 9:45PM,Hum 524 - Lecture Room,In Person,Duy Nguyen,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 449,Web Back-End Engineering,18685,04,DIS,Regular,SAT,09:00,11:45,Sa 9:00AM - 11:45AM,CS 101 - Teaching Lab,In Person,Duy Ho,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 454,Cloud Computing and Security,18811,07,DIS,Regular,"TUE,THU",11:30,12:45,TuTh 11:30AM - 12:45PM,CS 401 - Computer Lab,In Person,Yun Tian,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 454,Cloud Computing and Security,18819,08,DIS,Regular,TUE,16:00,18:45,Tu 4:00PM - 6:45PM,CS 101 - Teaching Lab,In Person,Yun Tian,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 455,Web Security,18523,02,DIS,Regular,WED,19:00,21:45,We 7:00PM - 9:45PM,MH 412 - Lecture Room,In Person,A S M Rizvi,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 455,Web Security,22433,05,DIS,Regular,"MON,WED",16:00,17:15,MoWe 4:00PM - 5:15PM,CS 406 - Teaching Lab,In Person,Michael Franklin,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 456,Network Security,18260,01,DIS,Regular,TUE,19:00,21:45,Tu 7:00PM - 9:45PM,Hum 409 - Lecture Room,In Person,Mikhail Gofman,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 456,Network Security,18510,02,DIS,Regular,THU,19:00,21:45,Th 7:00PM - 9:45PM,CS 110B - Lecture Room,In Person,Mikhail Gofman,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 456,Network Security,18835,06,DIS,Regular,"TUE,THU",14:30,15:45,TuTh 2:30PM - 3:45PM,CS 408 - Teaching Lab,In Person,Duy Ho,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 456,Network Security,18836,07,DIS,Regular,"TUE,THU",11:30,12:45,TuTh 11:30AM - 12:45PM,CS 101 - Teaching Lab,In Person,Duy Ho,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 459,Blockchain Technologies,18340,01,LEC,Regular,"MON,WED",10:00,11:15,MoWe 10:00AM - 11:15AM,CS 406 - Teaching Lab,In Person,Winnie Han,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 461,Agentic AI: Autonomous Intelligent Agents,22422,01,LEC,Regular,MON,19:00,21:45,Mo 7:00PM - 9:45PM,EC 203 - Lecture Room,In Person,Christopher Ryu,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 462,Software Design,18655,01,LEC,Regular,"MON,WED",08:30,09:45,MoWe 8:30AM - 9:45AM,EC 109 - Lecture Room,In Person,Mine Hagen,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 462,Software Design,18656,02,LEC,Regular,"MON,WED",10:00,11:15,MoWe 10:00AM - 11:15AM,EC 063 - Lecture Room,In Person,Mine Hagen,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 463,Software Testing,18160,01,DIS,Regular,"MON,WED",08:30,09:45,MoWe 8:30AM - 9:45AM,E-SE022 - Lecture Room,In Person,Ning Chen,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 464,Software Architecture,18158,01,DIS,Regular,THU,19:00,21:45,Th 7:00PM - 9:45PM,EC 122 - Lecture Room,In Person,Dan Benson,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 464,Software Architecture,18845,03,DIS,Regular,THU,16:00,18:45,Th 4:00PM - 6:45PM,EC 034 - Lecture Room,In Person,Mine Hagen,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 465,Modern Software Deployment and Operations,18802,01,LEC,Regular,"MON,WED",17:30,18:45,MoWe 5:30PM - 6:45PM,EC 167 - Lecture Room,In Person,Mutalip Kurban,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 471,Computer Communications,18151,03,DIS,Regular,"TUE,THU",10:00,11:15,TuTh 10:00AM - 11:15AM,CS 104 - Teaching Lab,In Person,Yun Tian,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 471,Computer Communications,18838,05,DIS,Regular,WED,16:00,18:45,We 4:00PM - 6:45PM,EC 049 - Lecture Room,In Person,Linh Trinh,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 471,Computer Communications,18837,07,DIS,Regular,MON,16:00,18:45,Mo 4:00PM - 6:45PM,KHS 270 - Lecture Room,In Person,Linh Trinh,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 471,Computer Communications,18674,11,DIS,Regular,"MON,WED",11:30,12:45,MoWe 11:30AM - 12:45PM,LH 403A - Lecture Room,In Person,Ning Chen,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 471,Computer Communications,18679,12,DIS,Regular,SAT,09:00,11:45,Sa 9:00AM - 11:45AM,Hum 414 - Lecture Room,In Person,Sean Wei,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 471,Computer Communications,18697,13,DIS,Regular,"MON,WED",19:00,20:15,MoWe 7:00PM - 8:15PM,EC 167 - Lecture Room,In Person,Mutalip Kurban,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 471,Computer Communications,21506,15,DIS,Regular,"TUE,THU",13:00,14:15,TuTh 1:00PM - 2:15PM,CS 102A - Lecture Room,In Person,Yun Tian,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 481,Artificial Intelligence,18165,02,DIS,Regular,"MON,WED",14:30,15:45,MoWe 2:30PM - 3:45PM,CS 401 - Computer Lab,In Person,Winnie Han,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 481,Artificial Intelligence,18188,03,DIS,Regular,"TUE,THU",17:30,18:45,TuTh 5:30PM - 6:45PM,EC 067 - Lecture Room,In Person,Anand Panangadan,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 481,Artificial Intelligence,18864,04,DIS,Regular,WED,19:00,21:45,We 7:00PM - 9:45PM,Hum 514 - Lecture Room,In Person,Doaa Abouzeid,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 481,Artificial Intelligence,18692,05,DIS,Regular,"TUE,THU",16:00,17:15,TuTh 4:00PM - 5:15PM,EC 067 - Lecture Room,In Person,Anand Panangadan,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 481,Artificial Intelligence,18460,07,DIS,Regular,"TUE,THU",10:00,11:15,TuTh 10:00AM - 11:15AM,CS 101 - Teaching Lab,In Person,Mira Kim,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 481,Artificial Intelligence,18663,09,DIS,Regular,"MON,WED",11:30,12:45,MoWe 11:30AM - 12:45PM,MOD 106 - Modular,In Person,Matthew Tran,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 481,Artificial Intelligence,18662,11,DIS,Regular,"MON,WED",10:00,11:15,MoWe 10:00AM - 11:15AM,Hum 514 - Lecture Room,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 481,Artificial Intelligence,21233,12,DIS,Regular,"TUE,THU",08:30,09:45,TuTh 8:30AM - 9:45AM,CS 401 - Computer Lab,In Person,Mira Kim,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 481,Artificial Intelligence,21237,13,DIS,Regular,"MON,WED",08:30,09:45,MoWe 8:30AM - 9:45AM,CS 406 - Teaching Lab,In Person,Winnie Han,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 483,Introduction to Machine Learning,18699,02,DIS,Regular,"MON,WED",10:00,11:15,MoWe 10:00AM - 11:15AM,CS 110B - Lecture Room,In Person,Nathan Justin,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 483,Introduction to Machine Learning,18700,03,DIS,Regular,"MON,WED",11:30,12:45,MoWe 11:30AM - 12:45PM,CS 300 - Teaching Lab,In Person,Nathan Justin,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 483,Introduction to Machine Learning,18528,05,DIS,Regular,SAT,13:00,15:45,Sa 1:00PM - 3:45PM,Hum 412 - Lecture Room,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 483,Introduction to Machine Learning,18711,06,DIS,Regular,"TUE,THU",14:30,15:45,TuTh 2:30PM - 3:45PM,EC 008 - Lecture Room,In Person,Anand Panangadan,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 483,Introduction to Machine Learning,21779,08,DIS,Regular,"TUE,THU",10:00,11:15,TuTh 10:00AM - 11:15AM,CS 401 - Computer Lab,In Person,Kanika Sood,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 483,Introduction to Machine Learning,22297,09,DIS,Regular,TUE,19:00,21:45,Tu 7:00PM - 9:45PM,EC 109 - Lecture Room,In Person,To Be Announced,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 484,Principles of Computer Graphics,22194,03,DIS,Regular,TUE,19:00,21:45,Tu 7:00PM - 9:45PM,EC 167 - Lecture Room,In Person,Dave Garcia-Gomez,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 485,Computational Bioinformatics,18320,01,DIS,Regular,"TUE,THU",10:00,11:15,TuTh 10:00AM - 11:15AM,CS 300 - Teaching Lab,In Person,Shawn Wang,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 486,Game Programming,21635,01,DIS,Regular,"MON,WED",17:30,18:45,MoWe 5:30PM - 6:45PM,CS 104 - Teaching Lab,In Person,Michael Shafae,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 490,Undergraduate Seminar in Computer Science,18310,01,SEM,Regular,TUE,19:00,21:45,Tu 7:00PM - 9:45PM,MH 514 - Lecture Room,In Person,Mustafa Ibrahim,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 490,Undergraduate Seminar in Computer Science,18859,04,SEM,Regular,"TUE,THU",10:00,11:15,TuTh 10:00AM - 11:15AM,CP 125 - Lecture Room,In Person,Rong Jin,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 490,Undergraduate Seminar in Computer Science,18694,08,SEM,Regular,THU,19:00,21:45,Th 7:00PM - 9:45PM,MH 504 - Lecture Room,In Person,Mustafa Ibrahim,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 490,Undergraduate Seminar in Computer Science,22464,10,SEM,Regular,"TUE,THU",08:30,09:45,TuTh 8:30AM - 9:45AM,E-SW011 - Lecture Room,In Person,Kanika Sood,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 490,Undergraduate Seminar in Computer Science,22465,11,SEM,Regular,"TUE,THU",14:30,15:45,TuTh 2:30PM - 3:45PM,SGMH 1113 - Lecture,In Person,Kanika Sood,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 491,Senior Capstone Project in Computer Science,18311,01,SEM,Regular,TUE,19:00,21:45,Tu 7:00PM - 9:45PM,E 202 - Lecture Room,In Person,Kyoung Shin,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 491,Senior Capstone Project in Computer Science,18322,02,SEM,Regular,THU,19:00,21:45,Th 7:00PM - 9:45PM,E 202 - Lecture Room,In Person,Lidia Morrison,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 491,Senior Capstone Project in Computer Science,18341,03,SEM,Regular,"TUE,THU",11:30,12:45,TuTh 11:30AM - 12:45PM,CS 300 - Teaching Lab,In Person,Mira Kim,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 491,Senior Capstone Project in Computer Science,18342,04,SEM,Regular,SAT,13:00,15:45,Sa 1:00PM - 3:45PM,Hum 523 - Lecture Room,In Person,Lidia Morrison,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 491,Senior Capstone Project in Computer Science,18832,05,SEM,Regular,WED,19:00,21:45,We 7:00PM - 9:45PM,EC 034 - Lecture Room,In Person,Kyoung Shin,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 491,Senior Capstone Project in Computer Science,18814,06,SEM,Regular,FRI,14:00,16:45,Fr 2:00PM - 4:45PM,CS 406 - Teaching Lab,In Person,Lidia Morrison,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 491,Senior Capstone Project in Computer Science,18526,08,SEM,Regular,"TUE,THU",11:30,12:45,TuTh 11:30AM - 12:45PM,Hum 128 - Lecture Room,In Person,Rong Jin,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 491,Senior Capstone Project in Computer Science,18527,09,SEM,Regular,"TUE,THU",14:30,15:45,TuTh 2:30PM - 3:45PM,CP 125 - Lecture Room,In Person,Marc Velasco,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 491,Senior Capstone Project in Computer Science,18532,10,SEM,Regular,MON,16:00,18:45,Mo 4:00PM - 6:45PM,LH 403A - Lecture Room,In Person,Itay Sharfi,2027-01-23,2027-05-14,Open,Spring 2027,False
+CPSC 491,Senior Capstone Project in Computer Science,18675,11,SEM,Regular,SAT,09:00,11:45,Sa 9:00AM - 11:45AM,Hum 412 - Lecture Room,In Person,Lidia Morrison,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 491,Senior Capstone Project in Computer Science,18780,12,SEM,Regular,MON,19:00,21:45,Mo 7:00PM - 9:45PM,Hum 523 - Lecture Room,In Person,Lidia Morrison,2027-01-23,2027-05-14,Wait List,Spring 2027,False
+CPSC 499,Independent Study,18060,01,SUP,Regular,,,,To Be Arranged,TBA,In Person,Duy Ho,2027-01-23,2027-05-14,Open,Spring 2027,True
+CPSC 499,Independent Study,18061,02,SUP,Regular,,,,To Be Arranged,TBA,In Person,Mikhail Gofman,2027-01-23,2027-05-14,Open,Spring 2027,True
+CPSC 499,Independent Study,18120,03,SUP,Regular,,,,To Be Arranged,TBA,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,True
+CPSC 499,Independent Study,18239,04,SUP,Regular,,,,To Be Arranged,TBA,In Person,To Be Announced,2027-01-23,2027-05-14,Open,Spring 2027,True
